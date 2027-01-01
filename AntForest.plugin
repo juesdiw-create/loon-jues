@@ -1,7 +1,8 @@
+
 #!name=蚂蚁森林助手
 #!desc=蚂蚁森林定时任务及接口适配框架
 #!author=AntForest
-#!version=1.0.0
+#!version=1.0.1
 
 [Script]
-cron "*/5 * * * *" script-path=https://YOUR-HOST/AntForest.js, timeout=120, tag=蚂蚁森林定时任务
+cron "*/5 * * * *" script-path=https://raw.githubusercontent.com/juesdiw-create/loon-jues/main/AntForest.js, timeout=120, tag=蚂蚁森林定时任务
